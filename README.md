@@ -30,8 +30,6 @@
 
 - **[alvaradomazzei.cl](https://github.com/c0hete/portfolio-laravel)** — My portfolio (Laravel 13 + PHP 8.4)
   with live threat telemetry, strict CSP and `security.txt`. Security as a visible feature.
-- **CronoApp** — Attendance-control SaaS for SMBs, instance-per-client model (Laravel + Docker + CI/CD).
-- **proyecto-olympo** — Secure AWS architecture (bastion host + private RDS + SSH tunnel + IAM).
 
 ---
 
