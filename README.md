@@ -2,8 +2,8 @@
 <h3 align="center">Full Stack Developer & DevSecOps Engineer · Temuco, Chile 🇨🇱</h3>
 
 <p align="center">
-  PHP/Laravel developer with 3+ years building production systems,
-  focused on integrating security across the whole development lifecycle (DevSecOps).
+  PHP/Laravel developer with 3+ years building and running production systems,
+  with a focus on DevSecOps.
 </p>
 
 <p align="center">
@@ -20,16 +20,18 @@
 
 **Infra & DevOps:** Linux (Ubuntu Server) · Docker · Nginx · WireGuard · GitHub Actions
 
-**Security:** OpenVAS · Burp Suite · OWASP ZAP · gitleaks · HSTS/CSP · fail2ban · GPG
+**Security:** OpenVAS · OWASP ZAP · gitleaks · HSTS/CSP · fail2ban · GPG
 
-**Frontend:** Blade · Tailwind CSS · Alpine.js · Vue · React
+**Frontend:** Blade · Tailwind CSS · Alpine.js · React
 
 ---
 
 ### 🚀 Featured projects
 
 - **[alvaradomazzei.cl](https://github.com/c0hete/portfolio-laravel)** — My portfolio (Laravel 13 + PHP 8.4)
-  with live threat telemetry, strict CSP and `security.txt`. Security as a visible feature.
+  with live threat telemetry, strict CSP and `security.txt`.
+- **[Bridge](https://github.com/c0hete/bridge)** — Orchestration of several AI agents over Git: append-only mailboxes,
+  least privilege per agent and HMAC-verified webhooks.
 
 ---
 
@@ -41,8 +43,8 @@
 <h3 align="center">Full Stack Developer & DevSecOps Engineer · Temuco, Chile 🇨🇱</h3>
 
 <p align="center">
-  Desarrollador PHP/Laravel con 3+ años construyendo sistemas en producción,
-  con foco en integrar seguridad en todo el ciclo de vida del desarrollo (DevSecOps).
+  Desarrollador PHP/Laravel con más de 3 años construyendo y operando sistemas en producción,
+  con foco en DevSecOps.
 </p>
 
 #### 🛠️ Stack
@@ -51,15 +53,15 @@
 
 **Infra & DevOps:** Linux (Ubuntu Server) · Docker · Nginx · WireGuard · GitHub Actions
 
-**Seguridad:** OpenVAS · Burp Suite · OWASP ZAP · gitleaks · HSTS/CSP · fail2ban · GPG
+**Seguridad:** OpenVAS · OWASP ZAP · gitleaks · HSTS/CSP · fail2ban · GPG
 
-**Frontend:** Blade · Tailwind CSS · Alpine.js · Vue · React
+**Frontend:** Blade · Tailwind CSS · Alpine.js · React
 
 #### 🚀 Proyectos destacados
 
 - **[alvaradomazzei.cl](https://github.com/c0hete/portfolio-laravel)** — Mi portafolio (Laravel 13 + PHP 8.4)
-  con telemetría de amenazas en vivo, CSP estricta y `security.txt`. La seguridad como característica visible.
-- **CronoApp** — SaaS de control de asistencia para PyMEs, modelo instancia-por-cliente (Laravel + Docker + CI/CD).
-- **proyecto-olympo** — Arquitectura AWS segura (bastión + RDS privado + túnel SSH + IAM).
+  con telemetría de amenazas en vivo, CSP estricta y `security.txt`.
+- **[Bridge](https://github.com/c0hete/bridge)** — Orquestación de varios agentes de IA sobre Git: buzones de solo agregar,
+  mínimo privilegio por agente y webhooks con verificación HMAC.
 
 </details>
